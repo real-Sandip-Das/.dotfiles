@@ -9,7 +9,7 @@ export OSH="$HOME/.oh-my-bash"
 
 # Set name of the theme to load. Optionally, if you set this to "random"
 # it'll load a random theme each time that oh-my-bash is loaded.
-OSH_THEME=""
+# OSH_THEME=""
 
 # If you set OSH_THEME to "random", you can ignore themes you don't like.
 # OMB_THEME_RANDOM_IGNORED=("powerbash10k" "wanelo")
@@ -110,6 +110,7 @@ aliases=(
 plugins=(
   git
   bashmarks
+  starship
 )
 
 # Which plugins would you like to conditionally load? (plugins can be found in ~/.oh-my-bash/plugins/*)
@@ -158,7 +159,6 @@ source "$OSH"/oh-my-bash.sh
 
 ### MY STUFF (NOT OH-MY-BASH) ###
 
-eval "$(starship init bash)"
 eval "$(keychain --quiet --eval --agents ssh id_ed25519_github)"
 export PATH=~/.npm-global/bin:$PATH
 # source /opt/ros/jazzy/setup.bash
