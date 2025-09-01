@@ -159,9 +159,9 @@ source "$OSH"/oh-my-bash.sh
 ### MY STUFF (NOT OH-MY-BASH) ###
 
 eval "$(starship init bash)"
-eval `keychain --quiet --eval --agents ssh id_ed25519_github`
+eval "$(keychain --quiet --eval --agents ssh id_ed25519_github)"
 export PATH=~/.npm-global/bin:$PATH
-source /opt/ros/jazzy/setup.bash
+# source /opt/ros/jazzy/setup.bash
 
 
 # >>> conda initialize >>>
@@ -192,3 +192,8 @@ else
 fi
 unset __mamba_setup
 # <<< mamba initialize <<<
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+. "$HOME/.cargo/env"
